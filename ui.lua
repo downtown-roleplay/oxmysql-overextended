@@ -1,4 +1,8 @@
 RegisterNetEvent('oxmysql:openUi', function(data)
+    if not LocalPlayer.state.isAdmin then
+        return false
+    end
+
     SendNUIMessage({
         action = 'openUI',
         data = data
